@@ -76,7 +76,7 @@ http://localhost:3000/api
 $ npm install
 ```
 
-## Compile and run the project
+## Compilar y ejecutar
 
 ```bash
 $ npm run start
